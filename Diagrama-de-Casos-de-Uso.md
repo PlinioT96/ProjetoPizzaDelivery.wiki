@@ -1,0 +1,1 @@
+![Diagrama](http://prntscr.com/s5m23v)
