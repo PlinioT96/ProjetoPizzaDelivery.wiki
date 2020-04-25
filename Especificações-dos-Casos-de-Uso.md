@@ -1,1 +1,1 @@
-https://github.com/PlinioT96/ProjetoPizzaDelivery/blob/master/ATUALIZADO_ModeloDeClasses.pdf
+https://github.com/PlinioT96/ProjetoPizzaDelivery/blob/master/ATUALIZADO_ProjPizzaDelivery.pdf
